@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Relax Zone</title>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="icon" type="image/x-icon" href="images/Logo.png">
+    </head>
+    <body class="main-page">
+        <h1 class="size">Here is your Relax Zone</h1>
+        <button onclick="toggleCalmMode()">Calm mode</button>
+
+        <button onclick="changeTextSize()">Change Text Size</button>
+        <button onclick="randomColor()">Random Color</button>
+
+        <h2>Release Stress</h2>
+        <button onclick="releaseStress()" class="big">Click to Release Stress</button>
+        <button onclick="resetClicks()">Reset Clicks</button>
+        <p id="clickCount">Clicks: 0</p>
+
+        <h3>Here is your Session Summary</h3>
+        <p id="timeSpent">Time spent: 0 seconds</p>
+
+
+        <h2>Daily Affirmations</h2>
+        <button onclick="showAffirmation()">Give me an Affirmation</button>
+        <button onclick="clearAffirmation()">Clear Affirmation</button>
+        <p id="affirmationText"></p>
+
+        <h2>Breathing Exercise</h2>
+        <button onclick="startBreathing()" id="breathingButton">Start Breathing Exercise</button>
+        <div id="countdown"></div>
+        <div id="bubble"></div>
+        <p id="breathText">Breath in..</p>
+
+        <a href="index.html">Back to Home</a>
+        <script src="script.js"></script>
+    </body>
+</html>
